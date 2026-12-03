@@ -37,7 +37,7 @@
     "@data-fair/lib-types-builder": "^1.8.0",
     "@data-fair/types-catalogs": "^0.7.0",
     "@types/fs-extra": "^11.0.4",
-    "@vitest/ui": "^3.2.4",
+    "@vitest/ui": "^5.1.2",
     "chalk": "^5.6.0",
     "dayjs": "^1.11.0",
     "draftlog": "^1.0.13",
@@ -46,7 +46,7 @@
     "husky": "^9.1.7",
     "neostandard": "^0.12.1",
     "typescript": "^5.8.3",
-    "vitest": "^3.2.4"
+    "vitest": "^5.1.2"
   },
   "relativeDependencies": {
     "@data-fair/types-catalogs": "../../catalogs/types-catalogs"
